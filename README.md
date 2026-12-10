@@ -115,7 +115,11 @@ To verify accuracy, security, and speed objectively, we ran `backend/scripts/run
 
 ## 3. System Flow Diagrams
 
-### 3.1 Query, Caching & Parallel Hybrid Retrieval Flow
+### 3.1 Repository Architecture Diagram
+
+[![Architecture diagram of ashwithkumar-1827/aegisrag](https://gitdiagram.com/ashwithkumar-1827/aegisrag/diagram.png)](https://gitdiagram.com/ashwithkumar-1827/aegisrag?utm_source=readme&utm_medium=picture)
+
+### 3.2 Query, Caching & Parallel Hybrid Retrieval Flow
 
 ```mermaid
 flowchart TD
@@ -146,7 +150,7 @@ flowchart TD
     SYN --> SSE
 ```
 
-### 3.2 Self-Healing SQL Loop & Async Ingestion Flow
+### 3.3 Self-Healing SQL Loop & Async Ingestion Flow
 
 ```mermaid
 flowchart LR
@@ -166,7 +170,7 @@ flowchart LR
     end
 ```
 
-### 3.3 Real-Time Glass-Box SSE Streaming Sequence
+### 3.4 Real-Time Glass-Box SSE Streaming Sequence
 
 ```mermaid
 sequenceDiagram
