@@ -1,0 +1,2 @@
+"postgres" "postgres_dev_password"
+"readonly_agent" "readonly_agent_password"

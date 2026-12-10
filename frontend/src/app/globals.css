@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    background-color: #090909;
+    color: #ffffff;
+    font-feature-settings: "cv01" 1, "cv05" 1, "cv09" 1, "cv11" 1, "ss03" 1, "ss07" 1;
+  }
+}
+
+.tabular-nums-clean {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "cv01" 1, "cv05" 1, "cv11" 1, "tnum" 1;
+}
+
+/* Minimal monochrome scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090909;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a3a;
+}
+
+/* DESIGN.md typography inside MessageBubble */
+.prose {
+  font-size: 15px;
+  line-height: 1.45;
+  letter-spacing: -0.15px;
+  color: #ffffff;
+}
+
+.prose p + p {
+  margin-top: 0.75rem;
+}
+
+.prose strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.prose ul,
+.prose ol {
+  margin: 0.6rem 0;
+  padding-left: 1.25rem;
+  color: #e5e5e5;
+}
+
+.prose ul {
+  list-style-type: disc;
+}
+
+.prose ol {
+  list-style-type: decimal;
+}
+
+.prose li + li {
+  margin-top: 0.3rem;
+}
+
+.prose code {
+  border-radius: 4px;
+  border: 1px solid #262626;
+  background-color: #090909;
+  padding: 0.1rem 0.35rem;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.82em;
+  color: #ffffff;
+}
+
+.prose pre code {
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: #ffffff;
+}
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 13px;
+}
+
+.prose th,
+.prose td {
+  border-bottom: 1px solid #1a1a1a;
+  padding: 0.5rem 0.65rem;
+  text-align: left;
+}
+
+.prose th {
+  border-bottom: 1px solid #262626;
+  color: #999999;
+  font-weight: 500;
+}
